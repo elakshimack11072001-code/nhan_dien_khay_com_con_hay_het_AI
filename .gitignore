@@ -1,0 +1,7 @@
+runs/
+do_an-2/
+*.pt
+*.xlsx
+logs/
+.venv/
+__pycache__/
